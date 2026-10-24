@@ -2,8 +2,8 @@
 
 **Slug:** `1m-agents-for-the-principal-humans-for-the-interest`
 **Category:** `economics`
-**Status:** published — GitHub is the home for now; `/insights` on mlsystemsri.com is available if it earns it
-**Canonical:** https://github.com/MLSystemsRI/ml-systems-public/blob/main/why/articles/1m-agents-for-the-principal-humans-for-the-interest.md
+**Status:** published 2026-10-24 — live on `/insights`
+**Canonical:** https://mlsystemsri.com/insights/1m-agents-for-the-principal-humans-for-the-interest
 **Companion:** [`../README.md`](../README.md) · [`../../docs/glossary.md`](../../docs/glossary.md) · [`../../docs/the-stage-were-at.md`](../../docs/the-stage-were-at.md)
 **Author:** Sal, founder of ML Systems — written October 24, 2026
 **Subtitle:** Split the national debt into two jobs. Give the principal to one million AI agents on a public schedule. Leave the interest with human taxpayers, who can already afford it. Then do the math honestly.
