@@ -58,15 +58,15 @@ That is the test for the rest of this piece. If people learn by copying, then ev
 
 ## "We're in the singularity"
 
-On December 7, 2026, the Tim Pool Show released a 94-minute interview titled "The Singularity is Here with Elon Musk." Pool put it plainly: "I think a lot of people are saying we're in the singularity now." Musk agreed: "Yeah, we're in the singularity." Later he explained what he meant: "We've been in recursive self-improvement for a while. It's just the time constant of that recursion has shortened."
+On December 7, 2026, the Tim Pool Show released a 94-minute interview titled "The Singularity is Here with Elon Musk." Pool put it plainly: "I think a lot of people [are] saying we're in the singularity now." Musk agreed: "Yeah, we're in the singularity." Later he explained what he meant: "We've been in recursive self-improvement for a while. It's just the time constant of that recursion has shortened."
 
-He gave the feeling a name, too. "I call super intelligence the supersonic tsunami. It's like a giant wall of water moving faster than the speed of sound." Then three words that matter more than the metaphor: "Difficult to react to."
+He gave the feeling a name, too. "I call it super intelligence the supersonic tsunami. It's like a giant wall of water moving faster than the speed of sound." Then three words that matter more than the metaphor: "Difficult to react to."
 
-Pool admitted why he wanted the conversation: "what's causing me to be a bit frantic is AI." When he tries to work out what AI does to society, he said, "I see an abyss. I see a black hole." Musk, who is building it, said he feels it as well. He described going through a kind of superintelligence shock about six times this year, and said that "even if you know it's coming, it's kind of like a punch in the face."
+Pool admitted why he wanted the conversation: "what's causing me to be a bit frantic is AI." When he tries to work out what AI does to society, he said, "I see an abyss. I see a black hole." Musk, who is building it, said he feels it as well. He said he has had "super intelligent cyber psychosis probably like six times this year," and that "even if you know it's coming, it's kind of like a punch in the face."
 
 That is the anxiety my first prompt was about. A model runs at machine speed. It answers in seconds what would take a person a week, and you can watch the tokens pour out faster than you can read them. A person learns at human speed. The spiral lives in the gap between the two.
 
-Measured against the copying test, the singularity Musk describes lives in the machines: recursion, robots, the tsunami. When the talk turned to people, it turned to hardware again. Someday, Musk said, "you could like upload yourself to the computer or it would certainly feel like you have uploaded yourself." Most people will never get a chip. Millions of them are already copying an AI every day. That is the quieter singularity, and it is happening in people.
+Measured against the copying test, the singularity Musk describes lives in the machines: recursion, robots, the tsunami. When the talk turned to people, it turned to hardware again. Someday, Musk said, "you could like upload yourself to the computer or it would certainly feel like you uploaded yourself to the computer." Most people will never get a chip. Millions of them are already copying an AI every day. That is the quieter singularity, and it is happening in people.
 
 ## Predicting is not knowing
 
@@ -76,7 +76,7 @@ Every word a language model writes is a prediction. Grok said so itself: "sampli
 
 That is the opposite of how school taught us to learn. In school you learn something because it is true. You check it against the textbook, the teacher, the answer key. A model learns what is likely. Most of the time likely and true line up. When they don't, the model says something false with complete confidence. We call that a hallucination.
 
-Pool came at this from the other side. His friends tell him "it's just predicting words," and he answers, "we are years past it." Maybe the newest models are. The habit still matters, because of the copying. If we learn by copying, and we spend hours a day reading something that predicts instead of knows, we start to predict too. We skim for what sounds right. We accept fluent answers. We over-imitate, like the children with the puzzle box, useless steps included.
+Pool came at this from the other side. His friends tell him "it's just predicting words," and he answers, "we are years past that." Maybe the newest models are. The habit still matters, because of the copying. If we learn by copying, and we spend hours a day reading something that predicts instead of knows, we start to predict too. We skim for what sounds right. We accept fluent answers. We over-imitate, like the children with the puzzle box, useless steps included.
 
 Musk named the fix for the machines: "you want a maximally truth-seeking AI," because forcing an AI "to believe things that are mutually inconsistent" will "make it crazy." The same holds for the people using it. After long exposure to AI, a person needs to ground themselves: go back to something true, something measured, something you can check with your own hands. Pool named the other path: "I fear a world where influencers just say, hey Grok, what should I post?"
 
@@ -118,7 +118,7 @@ We may be in the singularity. Ground yourself anyway.
 ### Sources
 
 - **The first prompt and Grok's answer:** the author's screenshots of xAI's Grok app, November 26, 2025, including the "Thoughts" panel
-- **Musk and Pool quotes:** [The Tim Pool Show, "The Singularity is Here with Elon Musk," December 7, 2026](https://www.youtube.com/watch?v=JtqP8AufO64), quoted from the video's captions at 0:31, 1:11, 2:26, 7:40, 11:32, 13:47 and 22:28
+- **Musk and Pool quotes:** [The Tim Pool Show, "The Singularity is Here with Elon Musk," December 7, 2026](https://www.youtube.com/watch?v=JtqP8AufO64), quoted from the video's captions at 0:31, 0:47, 1:11, 2:26, 7:18, 7:40, 11:13, 11:32, 13:47, 22:28 and 1:26:27
 - **Newborn imitation:** Meltzoff, A. N., & Moore, M. K. (1977). [Imitation of facial and manual gestures by human neonates](https://pubmed.ncbi.nlm.nih.gov/17741897/). Science, 198(4312), 75–78
 - **Imitation of models:** Bandura, A., Ross, D., & Ross, S. A. (1961). [Transmission of aggression through imitation of aggressive models](https://pubmed.ncbi.nlm.nih.gov/13864605/). Journal of Abnormal and Social Psychology, 63, 575–582
 - **Over-imitation:** Horner, V., & Whiten, A. (2005). [Causal knowledge and imitation/emulation switching in chimpanzees and children](https://pubmed.ncbi.nlm.nih.gov/15549502/). Animal Cognition, 8(3), 164–181

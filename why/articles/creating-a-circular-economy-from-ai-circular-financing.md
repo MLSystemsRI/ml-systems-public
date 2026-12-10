@@ -73,7 +73,7 @@ The rule our system follows is **RRR: Reuse › Resale › Recycle**. Every mate
 
 Right now the country mostly does the opposite. In 2018 the EPA counted 83 million tons of wood, drywall, brick, and shingles from construction and demolition. About 80% of it was buried.
 
-Taking a house apart instead of crushing it takes labor. Portland, Oregon has required deconstruction for its older houses for ten years. Researchers there measured about 350 hours of work to take a house apart by hand, against 32 to 48 hours to knock one down with an excavator. A study done for San Antonio found that a dollar spent on demolition becomes about 58 cents in local wages. A dollar spent on deconstruction becomes about $1.29, because it gets spent again: by the crew, the yard that sorts the lumber, the shop that re-mills it, and the store that sells it.
+Taking a house apart instead of crushing it takes labor. Portland, Oregon has required deconstruction for its older houses for ten years. Researchers there estimated 480 to 960 hours of work to take a house apart by hand, against 32 to 48 hours to knock one down with machinery. A study done for San Antonio found that deconstruction produces nearly four times the labor income of demolition, because the money gets spent again: by the crew, the yard that sorts the lumber, the shop that re-mills it, and the store that sells it.
 
 That labor is also the hard part. Hand deconstruction is slow and costly, which is why most owners still call the excavator. This is where AI comes in, as a force multiplier for people rather than a replacement for them. Our software does the counting, grading, pricing, routing, and matching to buyers. The crew does the work only hands can do. When each pair of hands recovers more value, each job pays for itself, and the circle's money becomes local jobs instead of leaving the state.
 
@@ -116,7 +116,7 @@ Thank you, Mr. Buffett.
 - **Rhode Island housing age (median year built; built before 1940):** [US Census Bureau, American Community Survey 2020–2024, tables B25035 and B25034, via Census Reporter](https://censusreporter.org/tables/B25035/?geo_ids=04000US44,01000US)
 - **Construction and demolition debris:** [US EPA, 2018 Fact Sheet](https://www.epa.gov/sites/default/files/2021-01/documents/2018_ff_fact_sheet_dec_2020_fnl_508.pdf)
 - **Deconstruction labor in Portland:** [Northwest Economic Research Center, Portland State University](https://pdxscholar.library.pdx.edu/nerc_pub/1/) · [City of Portland](https://www.portland.gov/bps/garbage-recycling/decon/news/2026/10/15/10-years-deconstruction-how-portland-turned-old)
-- **Local wages from demolition vs. deconstruction:** [PlaceEconomics, "Treasure in the Walls," 2021](https://www.placeeconomics.com/wp-content/uploads/2021/03/Final-Edits_Treasure-in-the-Walls_small.pdf)
+- **Labor income from demolition vs. deconstruction:** [PlaceEconomics, "Treasure in the Walls," 2021](https://www.placeeconomics.com/wp-content/uploads/2021/03/Final-Edits_Treasure-in-the-Walls_small.pdf)
 
 This article is commentary on public reporting and a description of ML Systems' own work. It is not financial, legal, or investment advice.
 
