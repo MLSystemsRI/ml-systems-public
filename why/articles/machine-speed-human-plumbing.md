@@ -34,6 +34,10 @@ On December 10, Microsoft shipped an emergency patch for a critical, actively ex
 
 It didn't stop at servers. Microsoft reported an AI attack framework used to poison a software updater, planting a password stealer across hundreds of companies. A worm called AI-Hulud started planting commands in the files that AI coding agents read, and reached 385 code repositories. Allstate told the SEC that suspicious activity starting November 18 was, in its words, "artificial intelligence-driven cyberattacks." MetLife described "an unprecedented cyber threat environment." Missouri's governor declared a state of emergency.
 
+It kept going while I wrote this. On December 16, Redis disclosed that an attacker had used stolen GitHub tokens to slip malicious workflows into its code repositories. The same day, Google introduced a new defensive AI model with a blunt line: "As attackers begin using agents to automate cyberattacks, standard defense is no longer enough." On December 17, the Justice Department confirmed that attackers had copied files from a legacy emergency-alert system; a security firm found the break-in through logs the ARTEX operators left behind. The department said the system "was being decommissioned" and "has been taken offline."
+
+The same war runs one login at a time, and YouTube shows it. In early December, Check Point Research reported 1,075 YouTube videos on 334 channels pushing malicious browser extensions at Roblox players; more than a third were posted on channels that appear to have been hijacked. On December 16, a Toronto content creator told CTV News she had lost her entire Google account, her phone wiped and her recovery options removed, until someone at YouTube helped her get it back.
+
 The numbers point the same way. CISA's list of flaws confirmed to be under active attack grew by more than 360 this year, against 245 in all of 2025. One security CEO told Reuters that AI lets attackers "operate up to 100 times faster than before."
 
 And Microsoft wrote the sentence that shapes everything below: "Patching alone does not remove an attacker's existing access."
@@ -110,6 +114,11 @@ So lock the site at night. And keep the level on the wall. Every course.
 - [The Hacker News: NemesIIS hackers use ARTEX](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html)
 - [Infrawatch: ARTEX and US government servers](https://infrawatch.com/blog/artex-us-government-servers-nemesiis)
 - [Reuters via Korea Times: US agencies hit by a new AI hacking wave](https://www.koreatimes.co.kr/world/20261215/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows)
+- [The Hacker News: hackers breach a US Justice Department system, Dec 17, 2026](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html)
+- [Redis: security incident in Redis development systems, Dec 2026](https://redis.io/blog/security-incident-redis-development-systems-122026/)
+- [Google: Gemini Titanium, Dec 16, 2026](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+- [Check Point Research: a YouTube campaign targeting Roblox players](https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/)
+- [CTV News via CP24: a creator's hacked Google account, Dec 17, 2026](https://www.cp24.com/news/canada/2026/12/17/we-were-so-exposed-woman-speaks-out-after-google-account-was-hacked/)
 - [TechCrunch: a new kind of attack targets coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
 - [Allstate 8-K, Dec 15, 2026](https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm) · [MetLife 8-K](https://www.sec.gov/Archives/edgar/data/0001099219/000109921926000069/met-20261118.htm)
 - [Sedalia Democrat: Missouri's state of emergency](https://sedaliademocrat.com/2026/12/16/bothwell-regional-health-center-investigating-potential-cybersecurity-breachkehoe-issues-state-of-emergency-over-cyberattacks/)
