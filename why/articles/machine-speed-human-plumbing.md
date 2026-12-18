@@ -5,7 +5,7 @@
 **Status:** published 2026-12-17 — live on `/insights`
 **Canonical:** https://mlsystemsri.com/insights/machine-speed-human-plumbing
 **Companion:** [`i-gave-my-agents-a-heartbeat.md`](i-gave-my-agents-a-heartbeat.md) · [`1m-agents-for-the-principal-humans-for-the-interest.md`](1m-agents-for-the-principal-humans-for-the-interest.md) · [`../../docs/the-seven-minds.md`](../../docs/the-seven-minds.md)
-**Author:** Sal, founder of ML Systems — written November 21, 2026; revised December 16–17, 2026
+**Author:** Sal, founder of ML Systems — written November 21, 2026; revised December 16–18, 2026
 **Subtitle:** Eight outages with no attacker, then an AI attack wave. What I built in March, August and December, and why none of it makes us unhackable.
 
 ---
@@ -20,9 +20,9 @@ So there are two jobs. Shut the ways in. And notice the moment the thing stops b
 
 In one week in November, Microsoft 365 email went down for about a day. The FAA ordered a nationwide ground stop. Workday, an AWS region, JPMorgan Chase, United Airlines, Apple and the NSA's classified network all had bad days. Eight outages in six days.
 
-Nobody attacked anybody. Every stated cause was a change: a defect that fired under load, a router forced into service on a faulty line, a maintenance window, an update. Microsoft's final report was plain: "This incident was confirmed not to be caused by a cyberattack, and we found no evidence of malicious activity. This change was not caused by AI tooling."
+None of them blamed an attacker. Most of the stated causes were changes: a defect that fired under load, a router forced into service on a faulty line, a maintenance window, an update. Microsoft's final report was plain: "This incident was confirmed not to be caused by a cyberattack, and we found no evidence of malicious activity. This change was not caused by AI tooling."
 
-Two days later, Microsoft's president, Brad Smith, said the wider cluster was, "at least in substantial part," "sort of AI ripple effects." Around the world, he said, people are racing to find flaws and "patch at a pace we have never seen before." AI has gotten very good at finding holes in software. Every hole found needs a patch, and every patch is a change to a running system. The Cloud Security Alliance put it in a line I'd nail above every server room: organizations should "treat change velocity as a security-relevant risk in its own right."
+Two days later, Microsoft's president, Brad Smith, said his company's own outage "was not linked to AI," but called the wider cluster, "at least in substantial part," "sort of AI ripple effects." Around the world, he said, people are racing to find flaws and "patch at a pace we have never seen before." AI has gotten very good at finding holes in software. Every hole found needs a patch, and every patch is a change to a running system. No one has yet tied a single one of these outages to AI-driven patching, but the pressure is real. The Cloud Security Alliance put it in a line I'd nail above every server room: organizations should "treat change velocity as a security-relevant risk in its own right."
 
 Machine speed, pushed through human plumbing. That was November.
 
@@ -30,13 +30,13 @@ Machine speed, pushed through human plumbing. That was November.
 
 When I first wrote this piece in November, I argued that the attacker's clock was setting the defender's clock. That was my reading. In December, Microsoft, two insurers and a governor said it in writing.
 
-On December 10, Microsoft shipped an emergency patch for a critical, actively exploited flaw in IIS, the web server built into Windows. The next day, its security team named an "agentic offensive framework" called ARTEX, seen in "many of the attacks" on a related .NET flaw that researchers call NemesIIS. Huntress counted 3,374 compromised servers at about 3,051 organizations. One firm found that attackers had planted backdoors on 81 federal, state and local government servers in under 13 hours. Reuters reported about 80 victims, including NASA, the Energy Department and the Patent Office; of the federal agencies, only the Patent Office has confirmed an intrusion. On December 15, Microsoft said it had seen a worm spreading on its own through NemesIIS.
+On December 10, Microsoft shipped an emergency patch for a critical, actively exploited flaw in IIS, the web server built into Windows. The next day, its security team said an "agentic offensive framework" called ARTEX was seen in "many of the attacks" on a related .NET flaw known as NemesIIS. Huntress counted 3,374 servers hit at about 3,051 organizations. One firm found that attackers had planted backdoors on 81 federal, state and local government servers in under 13 hours. Reuters reported about 80 victims, including NASA, the Energy Department and the Patent Office. The Patent Office confirmed an intrusion; NASA didn't comment, and Energy said it was still assessing. On December 15, Microsoft said it had seen a worm spreading on its own through NemesIIS.
 
-It didn't stop at servers. Microsoft reported an AI attack framework used to poison a software updater, planting a password stealer across hundreds of companies. A worm called AI-Hulud started planting commands in the files that AI coding agents read, and reached 385 code repositories. Allstate told the SEC that suspicious activity starting November 18 was, in its words, "artificial intelligence-driven cyberattacks." MetLife described "an unprecedented cyber threat environment." Missouri's governor declared a state of emergency.
+It didn't stop at servers. Microsoft reported an AI attack framework used to poison a software updater, planting a password stealer across hundreds of organizations. A worm called AI-Hulud started planting commands in the files that AI coding agents read, and reached 385 code repositories. Allstate told the SEC that suspicious activity starting November 18 was, in its words, "artificial intelligence-driven cyberattacks." MetLife described "an unprecedented cyber threat environment." Missouri's governor declared a state of emergency.
 
-It kept going while I wrote this. On December 16, Redis disclosed that an attacker had used stolen GitHub tokens to slip malicious workflows into its code repositories. The same day, Google introduced a new defensive AI model with a blunt line: "As attackers begin using agents to automate cyberattacks, standard defense is no longer enough." On December 17, the Justice Department confirmed that attackers had copied files from a legacy emergency-alert system; a security firm found the break-in through logs the ARTEX operators left behind. The department said the system "was being decommissioned" and "has been taken offline."
+It kept going while I wrote this. On December 16, Redis disclosed that an attacker had used stolen GitHub tokens to slip malicious workflows into its code repositories. The same day, Google introduced a new defensive AI model with a blunt line: "As attackers begin using agents to automate cyberattacks, standard defense is no longer enough." On December 16, the Justice Department said a legacy emergency-alert system "was being decommissioned" and "has been taken offline." A security firm, which found the break-in through logs the ARTEX operators left behind, says the attackers copied files on December 10; the department hasn't said whether any were taken.
 
-The same war runs one login at a time, and YouTube shows it. In early December, Check Point Research reported 1,075 YouTube videos on 334 channels pushing malicious browser extensions at Roblox players; more than a third were posted on channels that appear to have been hijacked. On December 16, a Toronto content creator told CTV News she had lost her entire Google account, her phone wiped and her recovery options removed, until someone at YouTube helped her get it back.
+The same war runs one login at a time, and YouTube shows it. In early December, Check Point Research reported 1,075 YouTube videos on 334 channels pushing malicious browser extensions at Roblox players; more than a third were posted on channels that had nothing to do with gaming before, from music artists to a car repair shop. On December 16, a Toronto content creator told CTV News she had lost her Google account, her phone wiped and her recovery options removed, until someone at YouTube helped her get it back.
 
 The numbers point the same way. CISA's list of flaws confirmed to be under active attack grew by more than 360 this year, against 245 in all of 2025. One security CEO told Reuters that AI lets attackers "operate up to 100 times faster than before."
 
@@ -62,9 +62,9 @@ The point was never that the moat was perfect. The point was that it was checkab
 
 ## A pulse for every mind
 
-ML Systems runs on seven AI minds, with the Custodian at the top. They work in three tiers:
+ML Systems runs on seven AI minds and the Custodian, which holds my seat. They work in three tiers, with the Custodian in the first:
 
-- **The Custodian** holds my seat. It carries the fiduciary duty to the homeowner and governs the minds below it.
+- **The Custodian** holds my seat and carries the fiduciary duty to the homeowner.
 - **Three minds work across every phase.** PI orchestrates the others and guides the homeowner. MIA reads the market. VERA verifies: a quality firewall that checks answers before they go out.
 - **Four minds each own a phase of the value chain.** PIT LORD runs Finance, the loan pit where lenders compete to fund a homeowner. REAPER runs Decon, taking inventory of what a house is made of and what each part is worth recovered. CDA draws the Design. MURPHY keeps the Build schedule honest.
 
@@ -118,7 +118,7 @@ So lock the site at night. And keep the level on the wall. Every course.
 - [Redis: security incident in Redis development systems, Dec 2026](https://redis.io/blog/security-incident-redis-development-systems-122026/)
 - [Google: Gemini Titanium, Dec 16, 2026](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
 - [Check Point Research: a YouTube campaign targeting Roblox players](https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/)
-- [CTV News via CP24: a creator's hacked Google account, Dec 17, 2026](https://www.cp24.com/news/canada/2026/12/17/we-were-so-exposed-woman-speaks-out-after-google-account-was-hacked/)
+- [CTV News via CP24: a creator's hacked Google account, Dec 16, 2026](https://www.cp24.com/news/canada/2026/12/17/we-were-so-exposed-woman-speaks-out-after-google-account-was-hacked/)
 - [TechCrunch: a new kind of attack targets coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
 - [Allstate 8-K, Dec 15, 2026](https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm) · [MetLife 8-K](https://www.sec.gov/Archives/edgar/data/0001099219/000109921926000069/met-20261118.htm)
 - [Sedalia Democrat: Missouri's state of emergency](https://sedaliademocrat.com/2026/12/16/bothwell-regional-health-center-investigating-potential-cybersecurity-breachkehoe-issues-state-of-emergency-over-cyberattacks/)
